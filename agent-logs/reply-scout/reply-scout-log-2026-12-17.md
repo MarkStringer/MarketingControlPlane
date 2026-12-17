@@ -1,0 +1,581 @@
+---
+id: reply-scout-log-2026-12-17
+type: agent_log
+agent: reply_scout
+status: draft
+---
+
+# Daily search query
+
+Google: `site:linkedin.com/posts "project management"`
+
+Full URL (past 24 hours): `https://www.google.com/search?q=site%3Alinkedin.com%2Fposts+%22project+management%22&tbs=qdr:d`
+
+Neither route in the brief produced a usable post. The Google URL returned HTTP 200 to curl with no `linkedin.com/posts/` links in the page. WebSearch with the brief's query returned 19 results: LinkedIn `/in/` profile pages and two projectmanagement.com blog pages, no `/posts/` URLs.
+
+**LinkedIn topic hubs:** spot check only. Five parent hubs (project-management, change-management, leadership, consulting, technology) showed nothing newer than 2026-09-16, so I did not crawl them.
+
+**Route used:** related posts on public post pages, third hop. I fetched the 230 posts dated August 2026 or later that first appeared in the 2026-12-16 log. All 230 returned a full page. They carried 1,571 distinct related posts, 1,132 of them not in any log or candidate, and 527 of those were dated June 2026 or later.
+
+No post from the last 24 hours was reachable. The newest unrecorded post was 2026-09-18.
+
+# Posts considered
+
+Read in full, or nearly (18):
+
+- https://www.linkedin.com/posts/michaelslage_ask-what-killed-a-project-and-people-point-activity-7485261406569881600-AkBE (2026-07-21): SELECTED (001). The drifting demand forecast. The reply says the evidence is the direction of the revisions, which the final version hides.
+- https://www.linkedin.com/posts/tymillerco_a-simple-number-breaks-the-alignment-theater-activity-7478432435848949762--iZt (2026-07-02): SELECTED (002). Alignment scored one to ten. The reply says scores spoken in turn anchor on the first one, and a three can become an eight with nothing taken off the list.
+- https://www.linkedin.com/posts/ivo-van-breukelen_airport-activity-7471548180833411072-58Qo (2026-06-13): SELECTED (003). The pilot who announced the delay. The reply says he could speak because he had already landed, so ask the people who have just left the project.
+- https://www.linkedin.com/posts/angelamontgomeryphd_projectmanagement-performance-criticalchain-activity-7479522729365299200-Y5Y4 (2026-07-05): SELECTED (004). 40% on time to 90% by finite scheduling. The reply says starting everything is how you avoid telling a sponsor to wait.
+- https://www.linkedin.com/posts/johnaechols_industrialmaintenance-maintainability-activity-7504710301146243073-qrXj (2026-09-13): REJECTED. Pretend the motor failed at 2 a.m. Excellent post about equipment layout; the only reply is a project analogy the post doesn't need. Reserve.
+- https://www.linkedin.com/posts/christopherreep_most-kaizen-events-produce-results-that-last-activity-7501942344577908737-PUwy (2026-09-05): REJECTED. Kaizen results fade after sixty days. Closes with five product links.
+- https://www.linkedin.com/posts/scotjohnson007_the-best-implementation-plan-includes-a-rehearsal-activity-7501617829817937920-OMHx (2026-09-04): REJECTED. Rehearse a failure before go-live. Good post, complete as it stands. Author already has an undecided draft in the queue.
+- https://www.linkedin.com/posts/christinedevol_our-organization-is-unique-i-hear-this-activity-7493637552562798592-jQSs (2026-08-13): REJECTED. "Our organization is unique." Agreeable and general; no claim to push on.
+- https://www.linkedin.com/posts/brownca_project-managers-should-lead-without-authority-activity-7492565541442920448-NBMI (2026-08-10): REJECTED. Lead without authority, not without support. Balanced to the point of nothing to add. Author already has a draft in the queue.
+- https://www.linkedin.com/posts/adam-burtt-8200445_is-your-consulting-firm-faking-disaster-recovery-activity-7491141205037273088-Ve1J (2026-08-06): REJECTED. Nobody owns proving the whole service recovers. Specialist, and leads to a paper download.
+- https://www.linkedin.com/posts/martongaspar_high-performing-product-managers-often-look-activity-7490772958894862340-jZhi (2026-08-05): REJECTED. Product managers who stop work. Already says weak bets and bad news should surface early; only agreement left.
+- https://www.linkedin.com/posts/rajiths_your-finance-team-is-not-slow-your-company-activity-7488631033291014144-QRd0 (2026-07-30): REJECTED. Companies record transactions and not decisions. Strong post, but the remedy is already in it. Reserve.
+- https://www.linkedin.com/posts/tiffanymasson_the-people-who-questioned-ai-did-not-disappear-activity-7486389775839416320-2_mN (2026-07-24): REJECTED. Falling override rate means trust or silence. Good argument that already makes the point Mark would make.
+- https://www.linkedin.com/posts/martongaspar_steve-jobs-pinned-picassos-bull-sketches-activity-7486097696026644480-NKj9 (2026-07-23): REJECTED. Picasso's bull and nine ways to trim a roadmap. List post.
+- https://www.linkedin.com/posts/sian-lewis-thepmococach_pmo-programmemanagement-transformation-activity-7483077894550831104-NvY4 (2026-07-15): REJECTED. All-green programmes are the worrying ones. Mark's own position; the reply would be agreement.
+- https://www.linkedin.com/posts/rajiths_finance-is-rarely-the-last-team-to-finish-activity-7482312889199104000-mnPM (2026-07-13): REJECTED. Finance is the last team allowed to start. True, but finance-close specific. Reserve.
+- https://www.linkedin.com/posts/bradsmith48_nobody-tells-the-truth-to-the-person-with-activity-7482037473913503745-Nb0y (2026-07-12): REJECTED. Nobody tells the truth to the biggest title. Theme already covered several times in the queue.
+- https://www.linkedin.com/posts/tim-bgreen_grit-or-quit-knowing-when-to-quit-balances-activity-7475548417054875649-N7la (2026-06-24): REJECTED. Grit or quit, kill criteria and sunk cost. Covers the counter-argument itself, and the queue already has sunk-cost drafts.
+
+Opening lines skimmed (477):
+
+- https://www.linkedin.com/posts/innocent-mzwamandla-ndlovu-6b1994172_let-us-simplify-this-topic-the-prominent-activity-7506694739883294720-9yPQ (2026-09-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sifiso-moyo-85426736_symphonybusinesschamber-modelle4romvilakazistreet-activity-7506410333100658688-0998 (2026-09-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_industrialautomation-troubleshooting-reliability-activity-7505218710744309760-3jqr (2026-09-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/johnaechols_industrialmaintenance-nightshift-maintenanceleadership-activity-7504960997041041408-qiAE (2026-09-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/the-best-of-ai_clear-prompts-are-not-about-control-they-activity-7504220575352152064-PSax (2026-09-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-executivepresence-emotionalintelligence-activity-7503932606443339776-qtmJ (2026-09-10): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-executiveleadership-thoughtleadership-activity-7503906016963534848-Venz (2026-09-10): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/marcus-myers-cx-msi-energy-training-coaching_passion-confidence-directness-activity-7503851704564645888-cY6h (2026-09-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/food-tech-pulse_food-safety-enforcement-maharashtra-fda-activity-7503834050848292866-LvGM (2026-09-10): REJECTED. Opening lines only. Food-safety news.
+- https://www.linkedin.com/posts/johnaechols_industrialmaintenance-troubleshooting-activity-7503826191426928640-ACyt (2026-09-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/marcus-myers-cx-msi-energy-training-coaching_training-experience-workforcedevelopment-activity-7503698536958623744-UGTv (2026-09-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-link-3287546_dailyleadership-artificialintelligence-activity-7503425748024709120-Y_AN (2026-09-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_one-of-your-best-employees-just-resigned-activity-7503418205881671680-LCQ_ (2026-09-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/marcus-myers-cx-msi-energy-training-coaching_lessonslearned-lessonsapplied-qualityassurance-activity-7503321955849097216-a-dF (2026-09-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anshuman_bethatmanager-activity-7502919983547682816-tuEu (2026-09-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/johnaechols_industrialmaintenance-troubleshooting-activity-7502362235797766145-BvWF (2026-09-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-execbrand-talentrisk-activity-7502060273592303616-ceaC (2026-09-05): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-execbrand-talentrisk-activity-7502050857224523776-p5pj (2026-09-05): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/johnaechols_maintenanceleadership-techniciandevelopment-activity-7502037152675860480-dQp5 (2026-09-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7501625700597215236-19wm (2026-09-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/russleads_frederick-herzberg-told-executives-that-the-activity-7501625149012684800-BYWu (2026-09-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/vusi-vokwana-3b310836_townshipeconomy-competitionpolicy-economicinclusion-activity-7501577398682009600-exSf (2026-09-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_aiagents-agentops-activity-7501565107177496576-EwSP (2026-09-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/devanshlakhani-financial-services_founderoffice-startupgrowth-businessstrategy-activity-7501502394728398848-Ayy- (2026-09-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hemangnaikvapi_we-keep-adding-habits-to-a-life-that-is-already-activity-7501474131264159745-7Sb- (2026-09-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/food-tech-pulse_foodsafety-foodfraud-foodtraceability-activity-7500889059897290752-Y-vW (2026-09-02): REJECTED. Opening lines only. Food-safety news.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_everyone-left-the-leadership-meeting-saying-activity-7500881487253135360-48Ql (2026-09-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7500175782506409985-LSuI (2026-08-31): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/devanshlakhani-financial-services_founderoffice-startupgrowth-businessstrategy-activity-7500050355213258752-4LXj (2026-08-31): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-execbrand-crisismanagement-activity-7499970182006657024-bvSI (2026-08-30): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_reliability-maintenanceleadership-manufacturing-activity-7499643886093406208-zKYW (2026-08-30): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/christopherreep_kaizen-leanmanufacturing-leanculture-activity-7499405588867710976-lM25 (2026-08-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/linda-grasso_in-the-age-of-ai-expertise-is-no-longer-activity-7499104278406578177-gCB- (2026-08-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_you-can-have-great-leaders-and-still-have-activity-7499069539230593024-EiG2 (2026-08-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_enterpriseai-aistrategy-activity-7499028343741157376-WnEg (2026-08-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/courtney-hirsch-0153bb7_pto-max-if-you-want-just-know-your-executive-activity-7498718679485026304-kcKJ (2026-08-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cicelysimpson_nobody-claps-when-a-new-leader-walks-in-activity-7498712301995249664-aFAO (2026-08-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/beuchelt_aisecurity-cybersecurity-aigovernance-activity-7498711677459132416-IPrH (2026-08-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_i-used-to-think-people-left-a-job-because-activity-7498692792861396992-seo8 (2026-08-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/christopherreep_your-best-lean-practitioner-cant-be-on-three-activity-7498681166678355968-dLrI (2026-08-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anthonyffrancis_how-to-stop-being-the-best-kept-secret-in-activity-7498669975977525249-kYwG (2026-08-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/devanshlakhani-financial-services_founderoffice-startupgrowth-investorreadiness-activity-7498599887748464640-QVGp (2026-08-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_the-quality-leaders-who-get-promoted-do-not-activity-7498499594885050368-Lmsp (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-communication-talentstrategy-activity-7498456683149447169-FqrZ (2026-08-26): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_reliability-maintenanceleadership-manufacturing-activity-7498440306455937024-CPyc (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/davidlinthicum_the-case-for-checking-the-narrative-three-activity-7498424830271111168-DY8Z (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/reddy-mallidi_enterpriseai-aiunleashed-leadingwithaiagents-activity-7498408924832866305-VNs3 (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/lingabson_the-best-bosses-dont-always-make-you-feel-activity-7498356118059008000-270T (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/poornachandra-kongara_a-data-analyst-today-needs-a-lot-more-than-activity-7498344008855871489-n-RN (2026-08-26): REJECTED. Opening lines only. Data analyst career list.
+- https://www.linkedin.com/posts/successful-project-managers_projectmanagement-pmo-projectmanager-activity-7498331275561287681-5IZu (2026-08-26): REJECTED. Template advert.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_reliability-industrialmaintenance-manufacturing-activity-7498323330274435073-uB_s (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/danish-refugee-council_press-release-el-ni%C3%B1o-to-supercharge-east-activity-7498285722991316992-_-BH (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/food-scito-dr-shagun-sharma-4100a9280_fssai-foodsafety-foodsafetyupdate-activity-7498232627435560961-lLa2 (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_foodtesting-foodbrands-compliancetesting-activity-7498224762993831936-RvEJ (2026-08-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-talentstrategy-execbrand-activity-7498199381372997632-Pzi4 (2026-08-26): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/daniellecanty_let-me-save-you-3-years-of-guessing-how-you-activity-7498046569674469376-6LS9 (2026-08-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_ai-will-not-fix-your-compliance-problem-activity-7498001357220511745--vA- (2026-08-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_reliability-industrialmaintenance-manufacturing-activity-7497995908777721856-0SDY (2026-08-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-link-3287546_dailyleadership-artificialintelligence-activity-7497989914026795009-vNEj (2026-08-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wesleyne_why-ceos-keep-buying-sales-solutions-that-activity-7497971599510474753-5ZcL (2026-08-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anshuman_the-biggest-mistake-with-ai-at-work-automating-activity-7497846467521560576-0G-0 (2026-08-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jamini-patel-lad_starting-a-new-job-isnt-just-about-learning-activity-7497693146286428161-baK_ (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/martongaspar_most-people-still-get-remote-product-work-activity-7497659961246736384-SPnC (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajiths_every-cfo-says-they-want-a-more-strategic-activity-7497645031151837184-IYbt (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_management-review-under-qmsr-is-documented-activity-7497639022685663233-j3o- (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/successful-project-managers_projectmanagement-projectmanager-leadership-activity-7497632083637415936-Kl-j (2026-08-24): REJECTED. Template advert.
+- https://www.linkedin.com/posts/lingabson_everyone-loves-the-idea-of-making-it-to-director-activity-7497631563657052160-NSb- (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_workers-who-were-satisfied-with-their-relationship-activity-7497612519210045441-sSuG (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_agentops-aigovernance-activity-7497578789946974208-6KBD (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ai-agent-in-action_a-new-claude-term-just-dropped-in-your-team-activity-7497525843926110208-sbfI (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/devanshlakhani-financial-services_founderoffice-startupgrowth-fundraising-activity-7497514979005378560-4B0n (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_maintenance-reliability-manufacturing-activity-7497451722651561984-_Zv5 (2026-08-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/pmitools_projectmanagement-projectmanagementtips-activity-7497393522812305408-tTkC (2026-08-23): REJECTED. Template advert.
+- https://www.linkedin.com/posts/farazanis_employees-who-feel-valued-at-work-are-far-activity-7497278468360114176-WEa3 (2026-08-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_gallup-found-that-73-of-employees-said-their-activity-7497254079438548992-4jaT (2026-08-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-talentstrategy-companyculture-activity-7497057277082783745-hHWh (2026-08-22): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_maintenance-reliability-industrialautomation-activity-7496904927949185024-bjdH (2026-08-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wesleyne_if-revenue-depends-on-three-people-you-don-activity-7496886650870894593-6V8X (2026-08-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/timhjrogers_dont-start-walking-until-you-know-where-activity-7496575192983400448-FMYv (2026-08-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_ai-governance-rarely-fails-because-the-board-activity-7496557529339101184--cGy (2026-08-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tiffanymasson_ai-was-not-put-in-charge-the-workflow-put-activity-7496536634243485696-fDN0 (2026-08-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajendradhandhukia_leadership-mindset-growth-activity-7496482920019390464-LlKM (2026-08-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/devanshlakhani-financial-services_startupgrowth-investorreadiness-founderoffice-activity-7496437709033443328-drpd (2026-08-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_a-lot-of-quality-directors-i-talk-to-think-activity-7496325213576384514-rRqA (2026-08-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_execbrand-talentrisk-executivesearch-activity-7496267519297630208-J-xN (2026-08-20): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/favourchukwujindum_day42-projectmanagement-activity-7496249726053302272-wRfA (2026-08-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_operationalexcellence-executiveleadership-activity-7496248752001789952-WiDe (2026-08-20): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/sunmati-jain-14b91b240_dataanalytics-powerbi-tableau-activity-7496109239820558336-ws3X (2026-08-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleydudarenok_sep2026-stanfordexecutiveprogram-stanfordgsbexeced-activity-7496038727345917952-Bsxr (2026-08-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_executiveleadership-talentrisk-operationalexcellence-activity-7495893455680765952-BGIV (2026-08-19): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/reddy-mallidi_leadingwithaiagents-aileadership-enterpriseai-activity-7495890085851197441-ewy_ (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/deepak--kumar_aileadership-projectmanagement-programmanagement-activity-7495888024321376256-CENt (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/juanojedajr_structuralaccountability-businessbuilding-activity-7495840877517426688-lNRs (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ilyasanis_clean-numbers-can-mislead-activity-7495816459437363200-GSaQ (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sonia-joly-1434b457_worldhumanitarianday-actforhumanity-activity-7495803621486419968-2_St (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajendradhandhukia_leadership-culture-mindset-activity-7495787768598446081-0NQs (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sian-lewis-thepmococach_pmo-projectmanagement-portfoliomanagement-activity-7495737131546402817-HBdy (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rohonmitra_productmanagement-productleadership-agile-activity-7495706149623812096-q7J5 (2026-08-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-talentrisk-executivepresence-activity-7495618460694110208-0SPT (2026-08-18): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/kentbusinesscollege_projectmanagement-pmp-projectleadership-activity-7495547414402236416-yM8L (2026-08-18): REJECTED. Opening lines only. Course promotion.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-talentstrategy-highperformance-activity-7495535693205544960-Vx2S (2026-08-18): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/themythslayer_why-do-successful-leaders-become-tyrants-activity-7495522537850683392-XnL- (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/project-management-learning_projectmanagement-pmo-projectcontrols-activity-7495473515987615745-wUuq (2026-08-18): REJECTED. Template advert or career list.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_if-your-quality-presentation-to-the-board-activity-7495464657801859072-g-Da (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-link-3287546_dailyleadership-artificalintelligence-activity-7495456992564629504-vEN1 (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajiths_behind-every-great-finance-function-is-an-activity-7495453517936189440-3BMV (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_your-best-employee-just-became-a-manager-activity-7495445657537650689-fhC2 (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_lasting-motivation-breaks-down-when-employees-activity-7495442074071142402-eK2P (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_gallup-research-says-managers-are-responsible-activity-7495433671802355712-AQDp (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/andersliulindberg_two-cfos-with-identical-technical-skills-activity-7495387677664591872-6knD (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sian-lewis-thepmococach_pmo-projectmanagement-portfoliomanagement-activity-7495374732318457856-k8QT (2026-08-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-executiveteam-companyculture-activity-7495153501937938432-LVGo (2026-08-17): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/wirehubs_boeing-aerospace-aviation-activity-7495151777294655488-j8O9 (2026-08-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rohonmitra_productmanagement-productstrategy-productleadership-activity-7495094588966330368-c28A (2026-08-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_a-meta-analysis-of-52-workplace-studies-involving-activity-7495074348073009152-pAhi (2026-08-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rohonmitra_before-i-say-yes-to-a-feature-activity-7494981352375877633-TdVI (2026-08-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/food-tech-pulse_foodsafety-foodregulation-foodindustry-activity-7494951160261320704-VuM3 (2026-08-17): REJECTED. Opening lines only. Food-safety news.
+- https://www.linkedin.com/posts/andrew-woodward-pbb_everyone-on-here-is-worried-about-agents-activity-7494860387910119424-dlyh (2026-08-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_executiveleadership-talentrisk-teamperformance-activity-7494812915309481984-4YDb (2026-08-16): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/davidlinthicum_unpopular-opinion-why-im-an-ai-skeptic-activity-7494798135563763712-B36q (2026-08-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/poornachandra-kongara_a-data-analyst-does-far-more-than-build-dashboards-activity-7494743187618451456-YacG (2026-08-16): REJECTED. Opening lines only. Data analyst career list.
+- https://www.linkedin.com/posts/cicelysimpson_you-can-win-every-argument-in-the-room-and-activity-7494363564745474048-426w (2026-08-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rohonmitra_productmanagement-fintech-productthinking-activity-7494256597456617472-NE2J (2026-08-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/deepak--kumar_strategyexecution-projectmanagement-programmanagement-activity-7494059463755276290-7QP5 (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/marcus-myers-cx-msi-energy-training-coaching_design-procurement-installation-activity-7494045672543956992-p9AG (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_your-ai-policy-wont-protect-your-organization-activity-7494015051788554240-4okL (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/courtney-hirsch-0153bb7_my-f-up-my-failure-as-ceo-assuming-experienced-activity-7494007656123252737-3PwF (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rohonmitra_20-product-requests-and-one-sprint-activity-7494007605275770880-nr-C (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/andersliulindberg_most-advice-about-a-cfos-departure-focuses-activity-7493996136538554368-OOF0 (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajendradhandhukia_leadership-mindset-growth-activity-7493968505592102913-1wW5 (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniloarba_pmo-projectmanagement-aigovernance-activity-7493948153344368640-G8sP (2026-08-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/danacastelli_creativeoperations-inhousecreative-reporting-activity-7493685610386239489-KzY4 (2026-08-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_construction-risk-management-methods-in-2026-activity-7493682812663844864-ROoy (2026-08-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ryerland_there-is-a-version-of-the-govtech-pitch-that-activity-7493675407330791426-8cKX (2026-08-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_some-organizations-dont-stop-growing-because-activity-7493633727588364288-oBjs (2026-08-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/poornachandra-kongara_becoming-a-data-analyst-is-not-about-learning-activity-7493633579592323073-zK2K (2026-08-13): REJECTED. Opening lines only. Data analyst career list.
+- https://www.linkedin.com/posts/antgrasso_enterpriseai-decisionmaking-activity-7493396271886520320-Oy6Z (2026-08-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_stop-waiting-to-feel-ready-ready-is-built-activity-7493377019892817920-pEps (2026-08-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleeta-jesudas_i-think-every-finance-team-has-someone-who-activity-7493352664252985344-A9Gk (2026-08-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/juanojedajr_structuralaccountability-researchcommunication-activity-7493304403815497728-hQuU (2026-08-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_stop-trying-to-go-viral-start-trying-to-activity-7493018432544722945-SHx_ (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/aminatjoyo_a-project-manager-is-all-about-communication-activity-7492983171937128449-Q12F (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_the-subtraction-strategy-ive-watched-activity-7492973112045748224-o6yR (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anna-l-anderson_project-managers-you-dont-need-the-most-activity-7492942911274307584-8J0O (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_supplier-quality-managers-face-a-constant-activity-7492927824190844928-zRVK (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cheriecomeau_executive-presence-does-not-require-charisma-activity-7492917415182508032-QgGC (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/poornachandra-kongara_the-best-data-analysts-think-beyond-the-dashboard-activity-7492913495244472320-Dn3i (2026-08-11): REJECTED. Opening lines only. Data analyst career list.
+- https://www.linkedin.com/posts/hide-oba-4259561bb_operator-is-not-responsible-for-the-production-activity-7492912857026764801-TTf2 (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wesleyne_if-your-sales-leaders-can-only-describe-the-activity-7492893991655473152-L2dn (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_dataquality-responsibleai-activity-7492868780478615552-Nfmx (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anita-davis-90b0b851_digitaltransformation-artificialintelligence-activity-7492799754083569664-YQwC (2026-08-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emekanwarulor_if-i-landed-in-canada-today-i-would-not-start-activity-7492472087685582848-mntp (2026-08-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mr-arjit-taneja_best-marketing-campaign-activity-7492422861408653312-VkVu (2026-08-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_foodsafety-foodtesting-laboratorytesting-activity-7492422516632653824-Nibt (2026-08-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleydudarenok_sep2026-stanfordexecutiveprogram-stanfordgsbexeced-activity-7492414860857659392-tw2p (2026-08-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mypathfinderconsulting_immigration-immigration2026-relocation-activity-7491901140561768448-tsP8 (2026-08-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anita-davis-90b0b851_projectmanagement-digitaltransformation-activity-7491885325494145024-D7z9 (2026-08-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tiffanymasson_you-approved-the-agent-once-it-approved-activity-7491825578162114560-2Vh- (2026-08-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wesleyne_a-documented-sales-process-does-not-make-activity-7491812588658438144-6gaA (2026-08-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anshuman_leadership-management-transformation-activity-7491693424127967232-vcRO (2026-08-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/henrysheykin_budgeting-fpanda-businessfinance-activity-7491474490170884096-AjcF (2026-08-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_growth-activity-7491456115785003009-IkUy (2026-08-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wesleyne_sometimes-the-sales-system-is-not-working-activity-7491446407237926912-SqJv (2026-08-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajendradhandhukia_leadership-growthmindset-leadershipdevelopment-activity-7491404023183626240-iiy5 (2026-08-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/reddy-mallidi_aiunleashed-aileadership-taskcrossover-activity-7491178000722534400-R4RY (2026-08-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/juanojedajr_structuralaccountability-researchcommunication-activity-7491136424344248320-AkM7 (2026-08-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tiffanymasson_your-ai-sees-the-pattern-it-may-miss-what-activity-7491100861260275712-eSuy (2026-08-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/poornachandra-kongara_your-next-data-role-is-one-skill-away-a-activity-7491099431216340993-V33Z (2026-08-06): REJECTED. Opening lines only. Data analyst career list.
+- https://www.linkedin.com/posts/ashwinbhadri_the-brands-scoring-highest-on-consumer-trust-activity-7490976995690856448-tUDg (2026-08-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleydudarenok_sep2026-stanfordexecutiveprogram-stanfordgsbexeced-activity-7490965353720807425-ErSu (2026-08-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_benefits-of-drones-for-the-construction-industry-activity-7490884089219043328-s26q (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/laurabarnard_the-top-6-project-management-mistakes-and-activity-7490837189933834240-_j8k (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/blessingafolabi_projectmanagement-problemsolving-leadership-activity-7490831499584376832-03KG (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/addyceo_studyabroad-internationaladmissions-scholarships-activity-7490828994481901569-IVx9 (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/blessingafolabi_projectmanagement-problemsolving-leadership-activity-7490823073324154880-9mBJ (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_digital-twins-for-construction-operations-activity-7490817080271716352-FAbx (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_the-future-of-ai-isnt-bigger-data-centersits-activity-7490802383271424000-ooY- (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/brownca_there-comes-a-point-in-almost-every-project-activity-7490768682579783680-dONU (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/marcus-myers-cx-msi-energy-training-coaching_controls-commissioning-leadership-activity-7490756904856756224-gin5 (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sian-lewis-thepmococach_pmo-portfoliomanagement-projectmanagement-activity-7490702290216062976-nsu6 (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/pragathinayak_branding-brandstrategy-beautyindustry-activity-7490696811557584896-FsfP (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/esther-ikwuegbu_projectmanagement-leadership-stakeholdermanagement-activity-7490694324142280704-LXCv (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anshuman_leadership-career-management-activity-7490584634011873280-35e1 (2026-08-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tamarastorm_i-used-to-spend-hours-crafting-the-perfect-activity-7490394599056715776-osKo (2026-08-04): REJECTED. Opening lines only. AI tool tips.
+- https://www.linkedin.com/posts/antgrasso_humancenteredai-automation-createimpact-activity-7490331172535910400-sv-g (2026-08-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kentbusinesscollege_projectcontrols-projectmanagement-projectprofessionals-activity-7490301304683048961-It0j (2026-08-04): REJECTED. Opening lines only. Course promotion.
+- https://www.linkedin.com/posts/wirehubs_boeing-aerospace-commercialaviation-activity-7490215343664054272-vXwP (2026-08-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleeta-jesudas_finance-is-rarely-the-last-team-to-finish-activity-7490060072971091968-MBvK (2026-08-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_if-you-have-good-people-why-are-you-still-activity-7490013694798610432-MLr6 (2026-08-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_growth-activity-7490002403426226176-Raee (2026-08-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajendradhandhukia_leadership-coaching-mindset-activity-7489968109974622208-cEAw (2026-08-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/temidayokristiyefunmi_as-an-aspiring-project-manager-if-you-only-activity-7489945742074257408-suLs (2026-08-03): REJECTED. Opening lines only. Career advice for new PMs.
+- https://www.linkedin.com/posts/blessingafolabi_projectmanagement-leadershipdevelopment-activity-7489936849453531136-qT_V (2026-08-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ericvento_every-major-cyber-incident-should-leave-us-activity-7489683396235841536-dXfl (2026-08-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-ceo-corporateculture-activity-7489379744677777408-ry6r (2026-08-01): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-ceo-corporateculture-activity-7489357046429974528-A7nl (2026-08-01): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/antgrasso_digitalworkplace-futureofwork-createimpact-activity-7489243829984804864-_J7v (2026-08-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anshuman_across-my-career-and-through-the-coaching-activity-7489160493211799552-BU2S (2026-08-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/davidlinthicum_the-agi-lie-why-big-tech-is-selling-you-activity-7488996972557795328-B4kX (2026-07-31): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/juanojedajr_structuralaccountability-thoughtleadership-activity-7488961697148235776-Jlq_ (2026-07-31): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_one-question-every-executive-should-ask-before-activity-7488926490135310336-GQuk (2026-07-31): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anshuman_bethatmanager-activity-7488786771095502848-2A9T (2026-07-31): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jeffreyburkett_solar-qualityassurance-pvmanufacturing-activity-7488611605325352961-y8Z5 (2026-07-30): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/alex-lyaschenko_this-is-a-good-example-of-why-the-approximation-activity-7488350690134683649-DtwE (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/laurabarnard_how-pmo-leaders-crush-their-authority-without-activity-7488332271167533058-0aOX (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_i-didnt-grow-up-around-money-or-business-activity-7488269616029278208-3hN1 (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleeta-jesudas_everyone-wants-the-cfo-to-become-more-strategic-activity-7488265608338276352-TzXQ (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ryerland_you-cannot-rush-a-government-buying-decision-activity-7488239455166939138-2vDt (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_i-sat-with-a-client-last-week-who-was-proud-activity-7488216894672396289-dUNw (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/christinecarrillo_fair-pay-isnt-an-expense-its-an-investment-activity-7488205543086628865-ZoBG (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tiffanymasson_they-approved-the-ai-they-never-decided-activity-7488201763670564865-b1UT (2026-07-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/temidayokristiyefunmi_i-teach-my-project-management-students-one-activity-7488187349080748032-LKAd (2026-07-29): REJECTED. Opening lines only. Career advice for new PMs.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_implementation-failure-patterns-scope-creep-activity-7487982325612343296-wNvT (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_ive-made-money-in-three-completely-different-activity-7487960107708911616-12wc (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7487906687752753152-qEMX (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_the-advice-i-got-in-my-20s-that-im-glad-activity-7487899716605702144-zrIh (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/andrewramdayal_there-is-so-much-nonsense-being-posted-on-activity-7487883580774326272-6pMH (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/joshuascarpino_aigovernance-secureandresponsibletechnology-activity-7487850608348102657-e616 (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hilerutledge_an-easy-way-to-misunderstand-the-eq-i-is-activity-7487843071251030016-qCq9 (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hide-oba-4259561bb_mitori-geiko-learning-by-observation-activity-7487839371337834497-v1Ii (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/successful-project-managers_projectmanagement-ai-leadership-activity-7487814188829040640-5vbp (2026-07-28): REJECTED. Template advert.
+- https://www.linkedin.com/posts/c%C3%A9line-mias-2531151b_see-link-below-for-drcs-new-report-on-el-activity-7487802593717424129-vEZ2 (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/temidayokristiyefunmi_how-do-you-decide-what-niche-to-play-in-as-activity-7487781093534900225-aT7y (2026-07-28): REJECTED. Opening lines only. Career advice for new PMs.
+- https://www.linkedin.com/posts/kentbusinesscollege_activity-7487763995492425728-5OaA (2026-07-28): REJECTED. Opening lines only. Course promotion.
+- https://www.linkedin.com/posts/thandokuhle-ngozo-b4924815_why-freezing-municipal-funds-wont-fix-local-activity-7487740016757035009-qrOo (2026-07-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_csuiteleadership-executivestrategy-corporateculture-activity-7487649896595075072-magX (2026-07-27): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/dr-jeff-holmes_you-are-not-responsible-for-your-teams-self-esteem-activity-7487635012998078465-96DE (2026-07-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tamarastorm_you-stopped-using-chatgpt-and-switched-to-activity-7487497517622820864-R-CF (2026-07-27): REJECTED. Opening lines only. AI tool tips.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_ai-projects-dont-fail-because-of-the-technology-activity-7487491360909012992-mXQV (2026-07-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/joshuascarpino_an-ai-governance-officer-expressed-disappointment-activity-7487480665295273984-eQ20 (2026-07-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cicelysimpson_your-biggest-leadership-strength-might-be-activity-7487478332553531392-_zB2 (2026-07-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_when-leaders-run-themselves-into-the-ground-activity-7487477710856925185-YwGU (2026-07-27): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/marcus-myers-cx-msi-energy-training-coaching_ai-real-understanding-activity-7487182416902578176-dQfk (2026-07-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/franciswolff_the-hardest-part-of-running-a-company-isnt-activity-7486782995358478336-gdr9 (2026-07-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cheriecomeau_nobody-warns-you-about-the-conversation-that-activity-7486780898374254592-wyhd (2026-07-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/martongaspar_most-product-managers-quit-ai-right-as-it-activity-7486774767954518017-ClOF (2026-07-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ryerland_the-hardest-objection-to-overcome-in-the-activity-7486427520167272448-8CIx (2026-07-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_people-stop-sharing-ideas-when-every-idea-activity-7486381912257904641--j9w (2026-07-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sian-lewis-thepmococach_thepmodiaries-pmo-pmoleadership-activity-7486314706056601602-JKMu (2026-07-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/the-best-of-ai_most-people-try-to-win-on-linkedin-by-posting-activity-7486184902657257472-Mdli (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_tim-fairley-activity-7486135590929739777-h8B7 (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_jensen-huang-nvidias-future-physical-ai-activity-7486105767926738944-RzUk (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_productivityhacks-techinbusiness-agilepm-activity-7486095306539970560-TsSC (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jeffreyburkett_energystorage-bess-qualityassurance-activity-7486068958605987841-XnuX (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/marklevison_scrum-activity-7486057964022181888-gdzQ (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleeta-jesudas_everything-is-running-smoothly-can-we-reduce-activity-7486049513653039106-xnjz (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_foodsafety-qualityassurance-fssai-activity-7485910611822993409-rqUX (2026-07-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/philip-monckton-1b678012_discovery-the-forgotten-phase-of-every-project-activity-7485781157381484544-f19C (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rocklambros_aisecurity-agenticai-aigovernance-activity-7485729161920249857-S466 (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/martongaspar_product-managers-dont-need-all-of-ai-activity-7485725441568325633-lp1d (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kentbusinesscollege_riskmanagement-pmp-projectcontrols-activity-7485705809604194304-XIlo (2026-07-22): REJECTED. Opening lines only. Course promotion.
+- https://www.linkedin.com/posts/laurabarnard_why-your-business-transformation-is-stuck-activity-7485681790523744256-OE32 (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_everyone-is-talking-about-ai-very-few-leaders-activity-7485680301327863808-t4fJ (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wesleyne_accountability-sets-the-standard-development-activity-7485646077161926657-Ac4A (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/christopheralanwhitehead_whats-one-responsibility-you-think-organisations-activity-7485614047967604736-9K3w (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajendradhandhukia_leadership-leadershipdevelopment-learning-activity-7485571722214162433-lkFn (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jasuja_a-clip-of-elon-musk-is-going-viral-right-activity-7485544164730777600-_QQh (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleydudarenok_sep2026-stanfordexecutiveprogram-stanfordgsbexeced-activity-7485529071028752385-EpJK (2026-07-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/martongaspar_the-best-paid-product-managers-were-specialists-activity-7485374617151414272-p-hJ (2026-07-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/henrysheykin_three-free-excel-dashboards-activity-7485355793807020032-Um_9 (2026-07-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/project-management-learning_projectmanagement-projectmanager-pmo-activity-7485335055083565056-ABdD (2026-07-21): REJECTED. Template advert or career list.
+- https://www.linkedin.com/posts/poornachandra-kongara_interviews-test-how-you-think-knowing-sql-activity-7485322652673404930-G1P6 (2026-07-21): REJECTED. Opening lines only. Data analyst career list.
+- https://www.linkedin.com/posts/cheriecomeau_your-11s-are-on-the-calendar-your-team-activity-7485314715259174913-CspY (2026-07-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jasuja_heres-what-nobody-tells-you-about-infrastructure-activity-7485166694747762688-86LT (2026-07-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_labintegrity-foodsafety-dataintegrity-activity-7485151526794063872-sO8s (2026-07-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_csuiteleadership-executivedrive-careerpositioning-activity-7485116835063865344-x23A (2026-07-20): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/courage-of-a-leader_amyriley-thecourageofaleader-leadershipcoaching-activity-7485045249296478208-ZCI0 (2026-07-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_few-days-back-white-house-announced-a-new-activity-7484955160906067968-uj3V (2026-07-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/scotjohnson007_the-phrase-seamless-integration-is-the-activity-7484947844685164546-19wW (2026-07-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cheriecomeau_your-leadership-habits-have-an-expiration-activity-7484946365215653889-Javd (2026-07-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/farazanis_the-people-i-remember-most-from-work-arent-activity-7484927569415315456-VA2G (2026-07-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_futureofwork-digitalskills-createimpact-activity-7484895203057737728-oCbu (2026-07-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anita-davis-90b0b851_projectmanagement-leadership-teamwork-activity-7484722299267538944-IXIj (2026-07-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/joshuascarpino_aigovernance-riskmanagement-cybersecurity-activity-7484679102222925825-lYXt (2026-07-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/marcus-myers-cx-msi-energy-training-coaching_perception-confident-value-activity-7484652707379564544-2aRu (2026-07-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tamarastorm_most-people-are-still-using-chatgpt-the-wrong-activity-7484563512288133121-Ti7C (2026-07-19): REJECTED. Opening lines only. AI tool tips.
+- https://www.linkedin.com/posts/pm-strategy-advisor_33000-impressions-on-our-founders-post-activity-7484383989353488384-zFx4 (2026-07-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_aiadoption-digitaltransformation-createimpact-activity-7484170354064658433-p_6v (2026-07-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/folasade-agunbiade-project-manager-25725628a_please-do-not-scroll-up-stay-with-me-you-activity-7484050872101150720-ADH7 (2026-07-18): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ninadtipnis_leadership-culture-talent-activity-7483826404078440448-kJ4d (2026-07-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/shakeeb-arshad_projectcontrols-planningengineer-primaverap6-activity-7483789759702581248-tAAF (2026-07-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/thefinancehouse_cfo-finance-activity-7483776916961943555-YoGJ (2026-07-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anshuman_bethatmanager-activity-7483713346446327808-GRrN (2026-07-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/asia-allah-buksh-202080209_primaverap6-projectplanning-planningengineer-activity-7483572503353720832-a8oQ (2026-07-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jeffreyburkett_energystorage-qualityassurance-batterystorage-activity-7483541791237992448-E8b9 (2026-07-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ryerland_there-is-a-version-of-the-govtech-pitch-that-activity-7483528482543759361-GjR0 (2026-07-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleydudarenok_today-i-stood-outside-linkedins-office-in-activity-7483430804727980032-gbZl (2026-07-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-haynes-170a5b1_ai-is-kinda-like-the-top-performer-on-the-activity-7483300114485141504-mmdB (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_let-me-save-you-a-year-of-bad-marketing-activity-7483233955383795712-yd8Y (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_unpopular-opinion-most-internal-quality-activity-7483203743870627840-mo_z (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajiths_i-think-ceos-have-designed-finance-incentives-activity-7483147111392452628-gx_S (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/billcaskey_as-a-sales-leader-you-have-a-blind-spot-activity-7483128263742074880-iL7e (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cheriecomeau_you-rehearsed-it-three-times-when-the-moment-activity-7483128240409108480-sZTg (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_proteinfoods-foodsafety-labelaccuracy-activity-7483114949842554881-pJBe (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/successful-project-managers_projectmanagement-projectcharter-pmo-activity-7483113939774566400-5jlz (2026-07-15): REJECTED. Template advert.
+- https://www.linkedin.com/posts/antgrasso_futureofwork-ai-createimpact-activity-7483083306067132416-FYhe (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/aadishsharma_fssai-foodsafety-highriskfood-activity-7483045112957124608-AJIu (2026-07-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-resilience-businessstrategy-activity-7483017047367393280-mC_V (2026-07-15): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-resilience-businessstrategy-activity-7482913057598300161--oDn (2026-07-14): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/daniellecanty_i-did-260k-in-30-days-for-one-of-my-programs-activity-7482833822892527616-68nq (2026-07-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chandeepchhabra_yes-power-bi-mcp-is-overrated-right-now-activity-7482803698759319552-lSdO (2026-07-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleeta-jesudas_the-biggest-career-mistake-finance-professionals-activity-7482796079919415296-0c4B (2026-07-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/carolynhealey_most-ai-programs-still-arent-hitting-the-activity-7482794403829313536-ORS9 (2026-07-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ninadtipnis_life-leadership-mindset-activity-7482755225477603328-oQ3k (2026-07-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sian-lewis-thepmococach_pmo-programmemanagement-transformation-activity-7482709079149436928-sOvG (2026-07-14): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_when-your-neck-hurts-you-know-and-feel-that-activity-7482551413680627712-1Iw4 (2026-07-13): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/martongaspar_moving-up-in-product-isnt-doing-more-its-activity-7482445655378952192-Djfm (2026-07-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/laurabarnard_impactenginebook-pmostrategies-pmostrategiespodcast-activity-7482414786765312000-j8mz (2026-07-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/davidlinthicum_the-consulting-collapse-why-big-firms-are-activity-7482396347992682496-95uO (2026-07-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hooria-rajpoot-21a24b25a_planningengineer-projectcontrols-primaverap6-activity-7482310849488023552-IcVd (2026-07-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hemangnaikvapi_it-is-possible-to-be-a-successful-manager-activity-7482267568305520641-PYl2 (2026-07-13): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chris-clark-pmp-778a3113_pmp-pmpexam-projectmanagement-activity-7482263503127552000-g55D (2026-07-13): REJECTED. Opening lines only. PMP exam advice.
+- https://www.linkedin.com/posts/rajiths_i-think-ceos-have-designed-finance-incentives-activity-7482044848645214208-iL08 (2026-07-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_most-people-spend-more-time-developing-their-activity-7482041208874233856-EOOx (2026-07-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_quality-professionals-are-leaving-the-field-activity-7481829720242978816-55hH (2026-07-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/joshuascarpino_ai-aigovernance-cybersecurity-activity-7481757384147902464-IUsG (2026-07-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cheriecomeau_leadership-does-not-feel-the-way-you-thought-activity-7481740219210309632-XlzS (2026-07-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/esther-ikwuegbu_projectmanagement-careergrowth-aspiringprojectmanager-activity-7481702620684865536-kknC (2026-07-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chrisrobbins95_businesspsychology-higheq-systemdesign-activity-7481327622187057152-nymD (2026-07-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/alex-lyaschenko_probabilistic-activity-drag-pm-world-journal-activity-7481243130340737024-uY9l (2026-07-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chris-clark-pmp-778a3113_pmp-projectmanagement-pmbok8-activity-7481193047679074304-8gjP (2026-07-10): REJECTED. Opening lines only. PMP exam advice.
+- https://www.linkedin.com/posts/meghan-mcdonough-pmp_projectmanagement-pmbok8-leadership-activity-7481067068759363584-Vb7z (2026-07-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/deepak--kumar_projectmanagement-programmanagement-pmo-activity-7481008499120930816-Sn1A (2026-07-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/addyceo_irelandimmigration-criticalskillspermit-activity-7480984199181676544-WBcK (2026-07-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_the-beginning-is-almost-always-the-toughest-activity-7480972124791205888-i7FZ (2026-07-09): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/charlotte-slente_last-week-in-paris-i-had-the-pleasure-of-activity-7480920809281298433-LxrM (2026-07-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/andreasrasche_big-picture-take-on-sustainability-reporting-activity-7480887630189015040-DVod (2026-07-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-lifeisagift-gratitude-activity-7480800747748552704-HSAw (2026-07-09): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/danacastelli_creativeoperations-inhousecreative-workflowdesign-activity-7480714935497314304-Jv2h (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/reddy-mallidi_aisecurity-phishing-jobsearch-activity-7480681814622097409-EIQA (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/the-illusion-channel-llc_the-fire-burns-bright-bill-leads-a-team-activity-7480650277633753089-5eLK (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anna-l-anderson_80-of-project-managers-waste-their-week-activity-7480621785260904448-tQCw (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7480616803191422976-GKP2 (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kayvon-jafarzadeh_stop-writing-longer-prompts-ive-watched-activity-7480606178423742465-WldU (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tamarastorm_the-3-biggest-mistakes-people-make-with-ai-activity-7480580202453196801-VQ_y (2026-07-08): REJECTED. Opening lines only. AI tool tips.
+- https://www.linkedin.com/posts/ashleydudarenok_sep2026-stanfordexecutiveprogram-stanfordgsbexeced-activity-7480514470725697536-7MMv (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/food-scito-dr-shagun-sharma-4100a9280_fssai-foodsafety-foodlabeling-activity-7480473849516449794-qs1z (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hemangnaikvapi_two-people-can-work-equally-hard-only-one-activity-7480455631817052160-iH8K (2026-07-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ryerland_one-of-the-things-i-love-about-selling-in-activity-7480266949512318977-sHb6 (2026-07-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/franciswolff_your-team-is-lying-to-you-not-on-purpose-activity-7480260349972107264-8sWY (2026-07-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kayvon-jafarzadeh_stop-blaming-your-ai-model-it-is-not-gpt-activity-7480243956170145792-syoB (2026-07-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/christinecarrillo_no-one-stays-for-the-perks-they-stay-to-activity-7480232977109721088-AhEl (2026-07-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/arpit-dhingra-54235a114_marketing-personalbranding-brandbuilding-activity-7480121205430210560-k69v (2026-07-07): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_china-split-harshest-desert-to-build-a-massive-activity-7479939393705680896-rdXA (2026-07-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/melissanatalielandry_what-if-i-told-you-that-leaving-work-on-time-activity-7479932430599102464-nT1e (2026-07-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/bill-hernandez-9b9450225_nobody-put-write-software-business-cases-activity-7479927235085279232-pCRJ (2026-07-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anna-l-anderson_project-management-isnt-just-splitting-activity-7479896997718646784-wYAc (2026-07-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ninadtipnis_leadership-ai-future-activity-7479858989439250433-AqIM (2026-07-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajendradhandhukia_leadership-management-culture-activity-7479851107763060736-X0fm (2026-07-06): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/food-safety-genie_fssai-foodsafety-foodcompliance-activity-7479818658622636032-ixlk (2026-07-06): REJECTED. Opening lines only. Food-safety news.
+- https://www.linkedin.com/posts/lucas-storm_a-lot-of-people-still-think-all-ai-tools-activity-7479489258014162944-m_ut (2026-07-05): REJECTED. Opening lines only. AI tool tips.
+- https://www.linkedin.com/posts/grace-ajayi_projectmanagement-intentional-faith-activity-7479180624860471297-LjSh (2026-07-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/martongaspar_the-faster-ai-makes-you-the-easier-youre-activity-7479180243342233600-MMjm (2026-07-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_reliability-maintenance-manufacturing-activity-7479168696465256450-eYUJ (2026-07-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-talentrisk-authenticleadership-activity-7479026220798484480-NE_e (2026-07-04): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/vishal-nagar-3a933217b_fssai-foodregulation-consumersafety-activity-7478671393962893312-e_Zf (2026-07-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_quality-system-maturity-isnt-about-how-many-activity-7478568234099572736-E5z1 (2026-07-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_supplier-portal-functionality-every-eqms-activity-7478429525543112704-NrB9 (2026-07-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/lucas-storm_you-switched-from-chatgpt-to-claude-and-activity-7478402163879157762-McjC (2026-07-02): REJECTED. Opening lines only. AI tool tips.
+- https://www.linkedin.com/posts/emma-johnson-7296b41ba_the-quality-teams-ive-seen-thrive-long-term-activity-7478205815737212928-_uci (2026-07-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/laurabarnard_what-is-an-epmo-your-organizations-strategy-activity-7478181734367260672-NjCE (2026-07-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_derisking-corporateculture-executivestrategy-activity-7478155402052804609-UN8z (2026-07-01): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/antgrasso_adaptiveorganizations-digitaltransformation-activity-7478055594650857472-maJ8 (2026-07-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/poornachandra-kongara_tools-get-you-hired-judgment-makes-you-valuable-activity-7478054458393030657-98zZ (2026-07-01): REJECTED. Opening lines only. Data analyst career list.
+- https://www.linkedin.com/posts/kyle-elmendorf-386a3057_nobody-wakes-up-and-decides-to-build-a-toxic-activity-7478051037061361664-dhPu (2026-07-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/maeleyrer_organisationalleadership-decisionmaking-activity-7477966399852834816-xU-b (2026-07-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/danielgoleman_ai-empathy-and-leadership-activity-7477784890218921984-iGkK (2026-06-30): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/dwhubbard_projectmanagement-projectriskmanagement-activity-7477728160168603649-nCXT (2026-06-30): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/robburton9_preparedex-activity-7477716035748487168-amE6 (2026-06-30): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/daniellecanty_i-spent-years-believing-that-needing-support-activity-7477715139434221568-quTi (2026-06-30): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/temidayokristiyefunmi_what-mid-level-experience-in-project-management-activity-7477654705947697152-a0Cg (2026-06-30): REJECTED. Opening lines only. Career advice for new PMs.
+- https://www.linkedin.com/posts/successful-project-managers_projectmanagement-projectkickoff-leadership-activity-7477641506514804738-iiqx (2026-06-30): REJECTED. Template advert.
+- https://www.linkedin.com/posts/davelinn_the-ai-bomb-we-didnt-see-coming-researchers-activity-7477370102586183680-7_N3 (2026-06-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/the-best-of-ai_free-credentials-wont-make-you-ai-ready-activity-7477336169081651200-BwIS (2026-06-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/charlotte-slente_drc-activity-7477256781778477056-PlFU (2026-06-29): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleydudarenok_sep2026-stanfordexecutiveprogram-stanfordgsbexeced-activity-7477132260136099840-rRNz (2026-06-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_high-performing-teams-dont-happen-by-accident-activity-7477103565124231168-dM4S (2026-06-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/learn-to-ai-page_most-people-use-chatgpt-like-a-search-bar-activity-7477041369879007232-O2g3 (2026-06-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/martongaspar_ai-made-product-management-harder-use-these-activity-7476998611873075200-e94u (2026-06-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anita-davis-90b0b851_projectmanagement-leadership-lessonslearned-activity-7476906952275611648-5t9k (2026-06-28): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ronald-klink_operationalresilience-businesscontinuity-activity-7476231947837431808-HWcz (2026-06-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/davidlinthicum_why-private-ai-is-the-smarter-bet-activity-7476219475931901953-PnfX (2026-06-26): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jeffreyburkett_solar-marketintelligence-supplychain-activity-7475915071169331200-AMXv (2026-06-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/carolynhealey_the-ceos-pulling-ahead-have-stopped-saying-activity-7475909317196525568-5Vj3 (2026-06-25): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/beverlysdavis_most-finance-teams-think-they-have-a-reporting-activity-7475574261017980928-DvzO (2026-06-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/laurabarnard_why-your-business-transformation-is-stuck-activity-7475568936764239874-ItdM (2026-06-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajiths_a-controller-shared-this-in-an-interview-activity-7475559632195973121-lsRk (2026-06-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/scotjohnson007_a-lot-of-vendors-sell-digital-transformation-activity-7475525686372458496-tQc6 (2026-06-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chrisrobbins95_the-likeability-friction-activity-7475520837585063937-WB6D (2026-06-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/shilpi-salwan_powerbi-datamodeling-powerquery-activity-7475400701175767040-J1z9 (2026-06-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_foodsafety-sfsi-foodregulation-activity-7475390284491747328-024e (2026-06-24): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/leonrawitz_i-thought-i-handled-the-conversation-well-activity-7475170814804328448-MhGr (2026-06-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hide-oba-4259561bb_kanban-is-a-double-edged-sword-activity-7475155819089694723-ab0N (2026-06-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mohan-abhijeeth-majety-0aaa88222_dataanalytics-businessintelligence-powerbi-activity-7475122681852370944-vST- (2026-06-23): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wrendillon_agreed-i-not-only-ground-my-interviews-in-activity-7474907506188820480-9fg5 (2026-06-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/brian-curtis-bcurtis_leadership-teamwork-companyculture-activity-7474870856440283136-INJU (2026-06-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chrisrobbins95_authenticity-vs-expectations-activity-7474816613398065152-iHdq (2026-06-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7474814000183279616-T9Nh (2026-06-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_your-biggest-ai-breach-probably-wont-trigger-activity-7474808437764263937-Ie9f (2026-06-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/garyjain_financekpis-businessgrowth-accounting-activity-7474800228555161602-3cT9 (2026-06-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_aiagents-digitalsovereignty-ai-activity-7474748406830190592-nI_J (2026-06-22): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/biaggiotriassi_leadership-executiveleadership-peoplefirst-activity-7474603421317087232-lSHB (2026-06-21): REJECTED. Opening lines only. Leadership lesson hung on a video clip.
+- https://www.linkedin.com/posts/tiffanymasson_ai-is-removing-the-practice-field-then-activity-7474430969983311872-e7Pl (2026-06-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/vusi-vokwana-3b310836_apartheidarchitecture-structuralintent-activity-7474342200143888384-8nN8 (2026-06-21): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/vusi-vokwana-3b310836_structuralintent-apartheidarchitecture-activity-7473961472377688064-Mko3 (2026-06-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_maintenance-reliability-tpm-activity-7473946909678960641-F2gm (2026-06-20): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/russleads_marshall-goldsmith-is-one-of-the-most-sought-after-activity-7473721315359825920-nLP_ (2026-06-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_manufacturing-reliability-maintenance-activity-7473719766868971520-9uZn (2026-06-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/andreasrasche_omnibus-activity-7473627578927489024-cstI (2026-06-19): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/kentbusinesscollege_pmo-projectmanagement-projectcontrols-activity-7473473549408825344-qJIg (2026-06-18): REJECTED. Opening lines only. Course promotion.
+- https://www.linkedin.com/posts/projectmanagementexpertaileen_aileen-ellis-pmp-exam-hacker-activity-7473081816476852224-lxM8 (2026-06-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_reliability-maintenance-manufacturing-activity-7473076679062634497-RTP1 (2026-06-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashleeta-jesudas_at-1047-pm-the-controller-is-not-thinking-activity-7473026713229316097-PLFO (2026-06-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michellelcox_the-leaders-deciding-your-future-are-working-activity-7473011682097807360-a75c (2026-06-17): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajiths_finance-teams-are-not-ignoring-ai-they-activity-7472744593650868224-9YXN (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ryerland_most-sales-conversations-in-local-government-activity-7472656772923568129-nFiv (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/juanojedajr_leadership-businessgrowth-governance-activity-7472649220261388289-Gd-r (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/purvamalik18_luxurybeauty-brandstrategy-luxurymarketing-activity-7472638869230931969-Joqz (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/courtney-hirsch-0153bb7_one-thing-people-dont-always-see-about-leadership-activity-7472627897816498176-auXO (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/scotjohnson007_i-was-looking-at-a-clients-it-budget-last-activity-7472626570759704577-q5D7 (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/the-cfo-office_24-sentences-every-cfo-must-hear-at-least-activity-7472622764672118784-PuL- (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B2-%F0%9D%97%BA%F0%9D%97%BC%F0%9D%98%80%F0%9D%98%81-%F0%9D%98%80%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B4%F0%9D%97%B6%F0%9D%97%B0-%F0%9D%97%B9%F0%9D%97%B2%F0%9D%97%AE-activity-7472619010803576832-urGw (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/explorecon_foodsafety-fssai-fssc22000-activity-7472514390596935680-F-GL (2026-06-16): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ivo-van-breukelen_environmental-economics-infrastructure-activity-7472297495084187649-5lA4 (2026-06-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/robert-tombs_the-light-side-of-project-management-why-activity-7472284976223428608-b7Lg (2026-06-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/courtney-hirsch-0153bb7_want-to-get-better-at-something-stop-waiting-activity-7472265500195045376--GDO (2026-06-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/lingabson_7-ways-leaders-respond-to-vague-feedback-activity-7472264165118738432-lMIn (2026-06-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_foodsafety-fssai-veganindia-activity-7472121744951050240-E-3P (2026-06-15): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/franciswolff_success-isnt-determined-by-how-fast-you-activity-7471200570217754624-kl1S (2026-06-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/the-best-of-ai_free-credentials-wont-make-you-ai-ready-activity-7471198221554446336-Imcq (2026-06-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chrisrobbins95_leadership-businesspsychology-leadershipmomentumos-activity-7471189090537885696-0lc3 (2026-06-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cheriecomeau_this-post-is-for-leaders-who-are-tired-of-activity-7471169481487278080-hyku (2026-06-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_for-decades-career-success-was-built-on-activity-7471169412528640000-4na4 (2026-06-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/wesleyne_more-calls-wont-fix-a-seller-who-believes-activity-7471165133768204288-rmgN (2026-06-12): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/rajiths_a-cfo-once-joked-to-me-budget-kickoff-activity-7470878767457038336-m914 (2026-06-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/sian-lewis-thepmococach_projectmanagement-pmo-leadership-activity-7470731859266707456-sGpk (2026-06-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/ashwinbhadri_foodsafety-fssai-foodpackaging-activity-7470700905420705792-q-tJ (2026-06-11): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/addyceo_i-want-to-talk-about-something-that-most-activity-7470610792166567937-cabE (2026-06-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7470466939304337408-1mUd (2026-06-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/garyjain_financialstatement-finance-businessaccounting-activity-7470451073955299328-3GDW (2026-06-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/justinbariso_how-emotionally-intelligent-leaders-use-the-activity-7470423786102689792-23YC (2026-06-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hassankhadra_the-project-management-institute-just-published-activity-7470422013795418112-x-f9 (2026-06-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_decisionintelligence-ai-leadership-activity-7470399686588170240-CTUu (2026-06-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/juanojedajr_a-new-component-has-been-added-to-structural-activity-7470321512106061824-uGtH (2026-06-10): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/addyceo_jobsearchstrategy-africanprofessionals-activity-7470188009934532609-_saX (2026-06-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/anna-l-anderson_project-managers-wont-disappear-in-the-ai-activity-7470112553742790656-f0Ia (2026-06-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jeffreyburkett_solar-qualityassurance-solarinspection-activity-7470100774853832705-WsPS (2026-06-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/davidlinthicum_beware-of-the-genai-token-trap-activity-7470045719614230528-r35F (2026-06-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/vusi-vokwana-3b310836_forcedentrepreneurship-constitutionalrights-activity-7470036991871541248-n4iH (2026-06-09): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/cristianramirez72_why-tech-companies-are-quietly-cancelling-activity-7469808744571523073-a_jE (2026-06-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/scotjohnson007_the-most-expensive-words-in-a-software-contract-activity-7469726631297990656-caAf (2026-06-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/christinecarrillo_no-one-stays-for-the-perks-they-stay-to-activity-7469723697571053568-81E9 (2026-06-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/michael-arnold-29316sc_projectspotlight-reliabilityengineering-activity-7469600046615822336-wAV2 (2026-06-08): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/food-tech-byte_maharashtrafda-foodsafety-tukarammundhe-activity-7469264227485171712-bnZ9 (2026-06-07): REJECTED. Opening lines only. Food-safety news.
+- https://www.linkedin.com/posts/franciswolff_6-drivers-keep-a-players-performing-at-their-activity-7468663893641564160-T951 (2026-06-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_%F0%9D%9F%B0-%F0%9D%97%A6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%BD%F0%9D%98%80-%F0%9D%97%A7%F0%9D%97%BC%F0%9D%98%84%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B1%F0%9D%98%80-%F0%9D%97%95%F0%9D%97%B2%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%B6-activity-7468632506435682304-Dvzg (2026-06-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/david-manela_success-is-boring-90-of-growth-comes-from-activity-7468629638303334401-h_Xg (2026-06-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/iamwaqasahmed_planningengineer-primaverap6-criticalpathmethod-activity-7468564216552230912-sdDb (2026-06-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/joshua-yahaya-136a0011b_projectmanagement-leadership-careergrowth-activity-7468542216563474433-f1eo (2026-06-05): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/oluwakemiadebowaleakinbulu_visibilityacademy-immigrantprofessionals-activity-7468300577760821249-1R7y (2026-06-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/tony-gambill-0227767_act-leadership-model-activity-7468270097430806530-Y0Fn (2026-06-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/jasuja_payments-has-never-been-primarily-a-technology-activity-7468134718446665729-8HYT (2026-06-04): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7467942109854068736-s42t (2026-06-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/inga-stirbytecybersecurityleader_67-of-security-teams-still-run-compliance-activity-7467924299861893120-yHBk (2026-06-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/project-managers1_projectmanagement-projectmanager-pmo-activity-7467899823942393856--tZP (2026-06-03): REJECTED. Template advert.
+- https://www.linkedin.com/posts/shrutiaquarious_ive-studied-hundreds-of-brands-but-glossier-activity-7467807366756110336-AbMl (2026-06-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/equinox-labs_fssaicompliance-foodsafety-foodbrand-activity-7467781996174372864-tU_D (2026-06-03): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/johnkloian_leadership-management-activity-7467677763110547456-q_bW (2026-06-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/keith-king-03a172128_kelly-ortbergs-mission-to-restore-boeing-activity-7467621098247933952-rWr5 (2026-06-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/hide-oba-4259561bb_toyota-calendar-activity-7467545585944915969-xFvZ (2026-06-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/antgrasso_ai-simulation-strategy-activity-7467500714328715265-1Vqv (2026-06-02): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/oluwayemisi-peters_internationaltalent-credentialrecognition-activity-7467221051366666244-_wU_ (2026-06-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/mark-hasebroock_what-they-dont-tell-you-in-the-boardroom-activity-7467214866798366721-Aos9 (2026-06-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/chrisrobbins95_top-down-vs-co-creation-activity-7467201099251351552-fWjx (2026-06-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/charlotte-slente_as-a-result-of-the-re-escalation-in-lebanon-activity-7467197365204963328-6pto (2026-06-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/scotjohnson007_the-most-critical-skill-in-enterprise-it-activity-7467183060782866432-8Zol (2026-06-01): REJECTED. Opening lines only; not shortlisted.
+- https://www.linkedin.com/posts/garyjain_financeroles-businessgrowth-finance-activity-7467155655150321664-0ViP (2026-06-01): REJECTED. Opening lines only; not shortlisted.
+
+Not skimmed (32):
+
+- activity-7498052821028835328 (no URL in the page) (2026-08-25): REJECTED. Not skimmed; no post URL in the page.
+- activity-7497653308061429760 (no URL in the page) (2026-08-24): REJECTED. Not skimmed; no post URL in the page.
+- activity-7495800050451853312 (no URL in the page) (2026-08-19): REJECTED. Not skimmed; no post URL in the page.
+- activity-7495746691946627073 (no URL in the page) (2026-08-19): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/samanthacurnow_influence-projects-pmo-activity-7494512338801246208-YJmD (2026-08-15): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7493638662191042560 (no URL in the page) (2026-08-13): REJECTED. Not skimmed; no post URL in the page.
+- activity-7491645714863878145 (no URL in the page) (2026-08-08): REJECTED. Not skimmed; no post URL in the page.
+- activity-7490772839571091456 (no URL in the page) (2026-08-05): REJECTED. Not skimmed; no post URL in the page.
+- activity-7488173548973350912 (no URL in the page) (2026-07-29): REJECTED. Not skimmed; no post URL in the page.
+- activity-7485683843811909632 (no URL in the page) (2026-07-22): REJECTED. Not skimmed; no post URL in the page.
+- activity-7485335503253340162 (no URL in the page) (2026-07-21): REJECTED. Not skimmed; no post URL in the page.
+- activity-7485044834592907264 (no URL in the page) (2026-07-20): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/abeckett1_one-of-the-most-important-steps-to-starting-activity-7482221417804034048-Po_p (2026-07-12): REJECTED. Not skimmed; text too short to carry an argument.
+- https://www.linkedin.com/posts/rebekah-bradley-ray-b2a786220_this-is-such-a-great-explanation-of-why-having-activity-7480686544341798912-rDO_ (2026-07-08): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7480251570711101440 (no URL in the page) (2026-07-07): REJECTED. Not skimmed; no post URL in the page.
+- activity-7480247576370454528 (no URL in the page) (2026-07-07): REJECTED. Not skimmed; no post URL in the page.
+- activity-7479948036320878592 (no URL in the page) (2026-07-06): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/jim-schreier-9999003_a-lot-of-factors-to-consider-here-its-activity-7479255215460995072-eRqE (2026-07-04): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7478779077957582850 (no URL in the page) (2026-07-03): REJECTED. Not skimmed; no post URL in the page.
+- activity-7478409663445671936 (no URL in the page) (2026-07-02): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/jim-schreier-9999003_whats-very-important-here-is-rinse-and-activity-7477813240463556609-hf3p (2026-06-30): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7477710906253086720 (no URL in the page) (2026-06-30): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/danish-refugee-council_drc-has-officially-launched-its-new-global-activity-7476244175064182784-YI2L (2026-06-26): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7476228069075161089 (no URL in the page) (2026-06-26): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/carolyn-fox-782029253_this-is-what-growth-looks-like-executive-activity-7473052977105276928-X1nI (2026-06-17): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7472759879942742016 (no URL in the page) (2026-06-16): REJECTED. Not skimmed; no post URL in the page.
+- activity-7472749905040568320 (no URL in the page) (2026-06-16): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/diptasree-c-aa78b314a_fssai-advisories-activity-7472660638683631616-aGlM (2026-06-16): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7472659809457258496 (no URL in the page) (2026-06-16): REJECTED. Not skimmed; no post URL in the page.
+- https://www.linkedin.com/posts/mark-witcher_managing-the-future-sounds-so-simple-but-activity-7472262960174944258-AZmX (2026-06-15): REJECTED. Not skimmed; text too short to carry an argument.
+- activity-7471308812113678336 (no URL in the page) (2026-06-12): REJECTED. Not skimmed; no post URL in the page.
+- activity-7470383673285197824 (no URL in the page) (2026-06-10): REJECTED. Not skimmed; no post URL in the page.
+
+Rejected as sets, not opened:
+
+- 605 related posts older than June 2026: REJECTED. Too old. IDs not recorded.
+- WebSearch results: REJECTED. Profile pages and blog pages, no posts.
+
+# Replies drafted
+- queue/reply-candidates/reply-candidate-2026-12-17-001-slage-the-revisions-only-went-up.md
+- queue/reply-candidates/reply-candidate-2026-12-17-002-miller-it-is-still-a-three.md
+- queue/reply-candidates/reply-candidate-2026-12-17-003-van-breukelen-he-had-already-landed.md
+- queue/reply-candidates/reply-candidate-2026-12-17-004-montgomery-everybody-elses-project-is-first.md
+
+# Notes
+- The selected posts are between five and six months old: Slage (2026-07-21) is the freshest, van Breukelen (2026-06-13) the oldest.
+- Engagement is low on all four. Slage and Miller have 3 reactions each, Montgomery 17 and van Breukelen 33.
+- van Breukelen's pilot story is second-hand and I could not confirm it happened. Mark should decide whether to reply to it.
+- The Miller reply questions Miller's own success story, so it is marked medium risk. It is not the same Miller as candidate 2026-12-04-001.
+- Montgomery's figures (45% faster, 40% to 90% on time) are from the post and unverified. The reply does not repeat them.
+- Supply is still frozen: the newest unrecorded post today was 2026-09-18, and no run has found anything after 2026-09-21.
+- LinkedIn did not rate-limit this run: 230 sequential fetches with a one-second gap, then four spaced fetches to check the shortlisted posts.
+- No em-dashes or hashtags in any reply body, and no invented first-person anecdotes.
+- observed/replies/ has no entry after 2026-04-13. If Mark has posted replies since then, they aren't recorded here.
+- The SessionStart marketing critic hook failed again (Anthropic API credit balance too low).
